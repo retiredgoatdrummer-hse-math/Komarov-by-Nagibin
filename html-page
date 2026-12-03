@@ -1,0 +1,489 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Юрий Нагибин - Комаров</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5f0ff 0%, #e8d9ff 100%);
+            color: #2d1b4e;
+            line-height: 1.8;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(127, 0, 255, 0.15);
+        }
+
+        h1 {
+            color: #7f00ff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-align: center;
+            font-weight: normal;
+        }
+
+        .author {
+            text-align: center;
+            color: #9966cc;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .text {
+            font-size: 1.15em;
+            text-align: justify;
+            text-indent: 2em;
+            margin-bottom: 20px;
+        }
+
+        .word {
+            cursor: pointer;
+            border-bottom: 2px dotted #7f00ff;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .word:hover {
+            background: rgba(127, 0, 255, 0.1);
+            border-bottom-style: solid;
+        }
+
+        .word.active {
+            background: rgba(127, 0, 255, 0.2);
+            border-bottom-style: solid;
+        }
+
+        .tooltip {
+            position: fixed;
+            background: #7f00ff;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.95em;
+            z-index: 1000;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            box-shadow: 0 4px 12px rgba(127, 0, 255, 0.3);
+        }
+
+        .tooltip.show {
+            opacity: 1;
+        }
+
+        .instruction {
+            background: rgba(127, 0, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 0.95em;
+            color: #6b4d9e;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .text {
+                font-size: 1.05em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Комаров</h1>
+        <div class="author">Юрий Нагибин</div>
+        
+        <div class="instruction">
+            💡 Нажмите на подчеркнутые слова, чтобы увидеть перевод
+        </div>
+
+        <div class="text">
+            Когда облака <span class="word" data-translation="наплывали - drifted, moved over">наплыва́ли</span> на солнце, вода в заливе из <span class="word" data-translation="голубовато-белёсой - bluish-white">голубова́то-белёсой</span> становилась <span class="word" data-translation="сизой - dark gray, leaden">си́зой</span> с <span class="word" data-translation="тусклым - dull, dim">ту́склым</span>, свинцовым отсветом. Большой, гладко <span class="word" data-translation="вылизанный - licked smooth, polished">вы́лизанный</span> волнами камень, <span class="word" data-translation="торчавший - sticking out, protruding">торча́вший</span> метрах в пяти от берега, тоже темнел, и от него ложилась на воду <span class="word" data-translation="бархатистая - velvety">бархати́стая</span> черная тень. Колеблемая волной тень то укорачивалась, то удлинялась, и мне стало казаться, будто у камня <span class="word" data-translation="плещется - splashes, plays">пле́щется</span> черный <span class="word" data-translation="тюлененок - baby seal">тюленёнок</span>.
+        </div>
+
+        <div class="text">
+            — Комаров, перестань! Слышишь, что тебе говорят, Комаров!
+        </div>
+
+        <div class="text">
+            Уже не в первый раз звучал за моей спиной этот <span class="word" data-translation="скрипучий - squeaky, creaky">скрипу́чий</span> женский голос. И всякий раз он призывал к порядку какого-то Комарова. «<span class="word" data-translation="Беспокойный - restless, troublesome">Беспоко́йный</span> мужчина, — подумал я о Комарове. — Чего он там <span class="word" data-translation="колобродит - messes around, acts up">колобро́дит</span>?» Но повернуться было лень, а к тому же <span class="word" data-translation="посмерклось - grew dark, became gloomy">посме́рклось</span>, и у большого камня вновь заиграл черный тюлененок. Видение обрело странную <span class="word" data-translation="устойчивость - stability, permanence">усто́йчивость</span>: чем дольше я смотрел, тем труднее было представить, что это всего лишь клочок тьмы.
+        </div>
+
+        <div class="text">
+            — Комаров, в последний раз говорю: оставь Рыжика в покое! — вновь <span class="word" data-translation="проскрипело - squeaked, creaked">проскрипе́ло</span> за моей спиной. — Встань, Комаров!
+        </div>
+
+        <div class="text">
+            — А я ничего не делаю! — послышался <span class="word" data-translation="сиповатый - slightly hoarse">сипова́тый</span>, недовольный голос.
+        </div>
+
+        <div class="text">
+            — Ты зачем <span class="word" data-translation="закладывал - put, placed">закла́дывал</span> ногу на Рыжика! — <span class="word" data-translation="негодующе - indignantly">негоду́юще</span> воскликнула воспитательница, и в лад ее скрипучему голосу рассыпались <span class="word" data-translation="трескучие - crackling">треску́чие</span> искры шелка.
+        </div>
+
+        <div class="text">
+            — А чего он лежит, как мертвый! — отозвался Комаров.
+        </div>
+
+        <div class="text">
+            — Зачем ты кидал песок в глаза товарищам?
+        </div>
+
+        <div class="text">
+            — Кто кидал? Я его сеял. Это ветер.
+        </div>
+
+        <div class="text">
+            <span class="word" data-translation="Мудрая - wise">Му́драя</span> <span class="word" data-translation="обоснованность - justification, reasoning">обосно́ванность</span> ответов Комарова явно ставила в тупик воспитательницу.
+        </div>
+
+        <div class="text">
+            — Тяжелый мальчик! — вздохнула она.
+        </div>
+
+        <div class="text">
+            — Я не тяжелый, — возразил Комаров и похлопал себя по животу. — Я после обеда тяжелый.
+        </div>
+
+        <div class="text">
+            Подошла молодая женщина в белом халате с повязкой медсестры на рукаве и молча показала на часы.
+        </div>
+
+        <div class="text">
+            — Подъем! Подъем! — закричала воспитательница и, как <span class="word" data-translation="клуша - hen, mother hen">клу́ша</span> крыльями, замахала короткими полными руками, родив настоящую электрическую бурю. — Одеваться и строиться!
+        </div>
+
+        <div class="text">
+            В воздухе послушно замелькали кусочки ситца — короткие ребячьи трусики, посыпался песок из <span class="word" data-translation="сандалий - sandals">санда́лий</span>, и вот уже первые пары чинно <span class="word" data-translation="подравниваются - line up, align">подра́вниваются</span> в затылок, и только Комаров, голый и <span class="word" data-translation="сумрачный - gloomy, sullen">су́мрачный</span>, не притронулся к одежде.
+        </div>
+
+        <div class="text">
+            — А купаться кто будет? — хмуро <span class="word" data-translation="бормотнул - muttered">бормотну́л</span> он как бы про себя.
+        </div>
+
+        <div class="text">
+            — Во всяком случае, не ты! — <span class="word" data-translation="съязвила - sarcastically remarked">съязви́ла</span> воспитательница, но, видимо зная, что от Комарова так просто не отделаться, сочла нужным добавить: — Врач запретил купаться: вода слишком холодная.
+        </div>
+
+        <div class="text">
+            — Дети могут простудиться? — серьезно спросил Комаров.
+        </div>
+
+        <div class="text">
+            — Хватит разговоров! Одевайся!
+        </div>
+
+        <div class="text">
+            Комаров с <span class="word" data-translation="ожесточением - vehemence, fury">ожесточе́нием</span> схватил трусики, но почему-то не надел их сразу, а сперва занял место в строю и лишь тогда, сделав из штанины кольцо, сунул в него ногу.
+        </div>
+
+        <div class="text">
+            — Пошли!
+        </div>
+
+        <div class="text">
+            Воспитательница хлопнула в ладоши, строй <span class="word" data-translation="колыхнулся - swayed, moved">колыхну́лся</span>, двинулся и тут же пришел в <span class="word" data-translation="замешательство - confusion, disarray">замеша́тельство</span>. Писк, гам, волнение. Что случилось? Комаров <span class="word" data-translation="споткнулся - stumbled">споткну́лся</span>, повалил идущего впереди мальчика, тот в свою очередь опрокинул следующего.
+        </div>
+
+        <div class="text">
+            Воспитательница навела порядок. Новая команда — и новая <span class="word" data-translation="свалка - pile-up, collision">сва́лка</span>.
+        </div>
+
+        <div class="text">
+            — Что с вами, дети?
+        </div>
+
+        <div class="text">
+            — Комаров падает...
+        </div>
+
+        <div class="text">
+            — Комаров, выйди из строя!
+        </div>
+
+        <div class="text">
+            Комаров <span class="word" data-translation="добросовестно - conscientiously">добросо́вестно</span> пытается выполнить приказание, делает странный, укороченный шаг и падает на песок.
+        </div>
+
+        <div class="text">
+            — Что с тобой, Комаров?
+        </div>
+
+        <div class="text">
+            — Плохо мое дело, — сказал Комаров, поднялся, шагнул и вновь упал.
+        </div>
+
+        <div class="text">
+            — Что это с ним? — В голосе воспитательницы отчаяние. — Неужели солнечный удар?
+        </div>
+
+        <div class="text">
+            Товарищи Комарова очень довольны, они весело смеются, затем один из них говорит:
+        </div>
+
+        <div class="text">
+            — Нина Павловна, он обе ноги в одну штанину сунул.
+        </div>
+
+        <div class="text">
+            У воспитательницы, верно, никогда не было собственных детей. Она <span class="word" data-translation="обескураженно - bewildered, disconcerted">обескура́женно</span> смотрит на Комарова, точно не зная, как помочь беде, затем нагибается и <span class="word" data-translation="неумело - clumsily, awkwardly">неуме́ло</span> <span class="word" data-translation="выпрастывает - frees, extracts">выпра́стывает</span> ногу Комарова из штанины.
+        </div>
+
+        <div class="text">
+            — Зачем ты это сделал? — говорит она, распрямляясь.
+        </div>
+
+        <div class="text">
+            — Так интересней, — спокойно и <span class="word" data-translation="благожелательно - benevolently, kindly">благожела́тельно</span> поясняет Комаров и, вдруг <span class="word" data-translation="осененный - inspired, struck by">осенённый</span> новой идеей, спрашивает: — Нина Павловна, а что такое человек?
+        </div>
+
+        <div class="text">
+            — Не знаю! — раздраженно <span class="word" data-translation="отмахнулась - waved off, dismissed">отмахну́лась</span> воспитательница, и я подумал, что она сказала правду.
+        </div>
+
+        <div class="text">
+            Группа тронулась дальше и вскоре скрылась в прибрежном сосняке.
+        </div>
+
+        <div class="text">
+            А через несколько дней я снова встретился с Комаровым.
+        </div>
+
+        <div class="text">
+            Я возвращался с моря по крутой песчаной улице. Вдоль правой ее стороны тянулась изгородь, дальше круто вверх забирал густой сосняк; по левую же сторону раскинулись <span class="word" data-translation="пустыри - war wastelands, abandoned lots">пустыри́</span> войны́, не обжитые до сих пор; они густо поросли <span class="word" data-translation="папоротником - fern">па́поротником</span> и какими-то непривычного вида <span class="word" data-translation="хвощами - horsetails (plants)">хвоща́ми</span>, едко пахнущими <span class="word" data-translation="скипидаром - turpentine">скипида́ром</span>.
+        </div>
+
+        <div class="text">
+            И вот когда я <span class="word" data-translation="поравнялся - drew level, came alongside">поравня́лся</span> со <span class="word" data-translation="штакетником - fence, picket fence">штаке́тником</span>, одна из планок его вдруг сдвинулась в сторону, в широкой щели показалась маленькая, <span class="word" data-translation="иссеченная - cut, scratched">иссе́ченная</span> белыми травяными порезами нога в сандалии, затем <span class="word" data-translation="панамка - panama hat, sun hat">пана́мка</span>, похожая на поварской колпак, загорелая испачканная рука и, наконец, вся фигура моего пляжного знакомца. Он вылез, осмотрелся кругом — я почувствовал на себе его <span class="word" data-translation="настороженный - alert, wary">насторо́женный</span> взгляд и сделал вид, что он меня нисколько не занимает. Тогда он аккуратно поставил планку на прежнее место и залился долгим <span class="word" data-translation="торжествующим - triumphant">торжеству́ющим</span> смехом. Не было никаких сомнений: Комаров совершил побег.
+        </div>
+
+        <div class="text">
+            Каюсь, я не взял Комарова за руку и не отвел его к воспитательнице. Улица была помечена знаками, запрещающими проезд, и Комарову ничто не грозило, к тому же и я был рядом. Правда, воспитательница переживет несколько неприятных минут, но... поделом ей.
+        </div>
+
+        <div class="text">
+            Мне приходилось несколько раз в день проходить мимо этого детского сада, и я убедился, что здешняя воспитательница явно не в ладах с природой. Она не доверяла молодым колючим <span class="word" data-translation="сосенкам - young pine trees">со́сенкам</span>, кустарнику, приютившему густую тень, дальним уголкам сада, заросшим дикой <span class="word" data-translation="малиной - raspberries">мали́ной</span> и <span class="word" data-translation="ежевикой - blackberries">ежеви́кой</span>. Из всей обширной территории сада она оставила своим питомцам лишь гладкий <span class="word" data-translation="пятачок - small patch, spot">пятачо́к</span> <span class="word" data-translation="крокетной - croquet">кроке́тной</span> площадки. И стоило кому-нибудь из ребят в погоне за жуком или просто в порыве любознательности нарушить запретную зону, как испуганный окрик немедленно настигал беглеца.
+        </div>
+
+        <div class="text">
+            Конечно, так ей было куда удобнее блюсти своих питомцев, но мне казалось, что она слишком упрощает себе задачу. «Пусть Комаров погуляет на воле, — решил я и предоставил ему свободу. — Что-то он станет делать?»
+        </div>
+
+        <div class="text">
+            Внизу, по приморскому шоссе, звонко сигналя на поворотах, проносились легковые машины, грузовики, тяжело <span class="word" data-translation="осевшие - sagging, heavy-set">осе́вшие</span> автобусы, отчаянно <span class="word" data-translation="тарахтели - rattled, clattered">тарахте́ли</span> мотоциклы, но Комарова, городского ребенка, не привлекали знакомые городские шумы. Не обратил он никакого внимания и на спускающихся с горы велосипедистов, которые, держась рукой за седло, бежали вдогонку за своими <span class="word" data-translation="позванивающими - jingling, tinkling">позва́нивающими</span> на неровностях дороги велосипедами...
+        </div>
+
+        <div class="text">
+            Комарова привлекал <span class="word" data-translation="девственный - pristine, untouched">де́вственный</span> мир, и он <span class="word" data-translation="заковылял - hobbled, limped">заковыля́л</span> на бугор. Неожиданности подстерегали его здесь на каждом шагу. Вот он наступил на какую-то дощечку, и из под нее с упругим щелком выскочила зеленая сосновая шишка. Пролетев метра полтора, шишка приземлилась на краю дорожки, под кустом <span class="word" data-translation="таволги - meadowsweet">та́волги</span>, чуть поворочалась и улеглась спокойно. Это была цельная <span class="word" data-translation="крепенькая - sturdy, firm">кре́пенькая</span> молодая шишка, верно, еще никогда не виденная Комаровым, потому что такие шишки прочно держатся на ветках, а по цвету неотличимы от хвои. К тому же она прыгала! Легким, крадущимся шагом Комаров приблизился к шишке и прихлопнул ее ладонью. Попалась! Он ощупал пальцами твердое <span class="word" data-translation="ребристое - ribbed">ребри́стое</span> тело шишки, но это не открыло ему тайны маленького зеленого <span class="word" data-translation="кругляша - small round object">кругляша́</span>.
+        </div>
+
+        <div class="text">
+            — Ты разве умеешь прыгать? — спросил Комаров.
+        </div>
+
+        <div class="text">
+            Не получив ответа, он решил испытать шишку: он положил ее на землю и отвернулся. Нет, шишка спокойно лежит на том же месте, она не делает ни малейшей попытки к бегству. Тогда Комаров зажал шишку в кулаке и в тот же миг увидел еще две такие же шишки под кустом таволги. Он хотел достать их и вдруг с болезненным криком отдернул руку: он <span class="word" data-translation="острекался - got stung, scratched">острека́лся</span> о крапиву, впутавшую свои колючие листья в ветку таволги. Комаров потер руку, полизал ее языком и вновь потянулся за шишками, внимательно следя за тем, откуда придет боль. Вот он коснулся цветка, отодвинул мягкий <span class="word" data-translation="морщинистый - wrinkled, crinkled">морщи́нистый</span> лист, и тут неприметный колючий страж опять вонзил ему в руку свои шипы...
+        </div>
+
+        <div class="text">
+            Но на этот раз Комаров только <span class="word" data-translation="поморщился - winced, grimaced">помо́рщился</span>.
+        </div>
+
+        <div class="text">
+            Он подполз под куст, осторожно отделил стебель крапивы и смелым движением вырвал его из земли. Колючки разом смялись под сильной хваткой и уже не смогли впиться в кожу. Это было настоящее открытие, и теперь Комаров легко овладел шишками. Но все три не поместились у него в кулаке, и он <span class="word" data-translation="схоронил - hid, concealed">схорони́л</span> одну шишку под <span class="word" data-translation="лопухом - burdock leaf">лопухо́м</span>. Размахивая крапивой, он побрел вверх по улице.
+        </div>
+
+        <div class="text">
+            Ноги его разъезжались в песке, к тому же путь ему преграждали большие округлые <span class="word" data-translation="валуны - boulders">валуны́</span>, торчащие из земли. Комарову пришлось огибать каждый валун. Когда же он попытался пройти по гладкой поверхности камня, то немедленно поскользнулся. Комаров никому не давал спуску: он остановился и основательно высек камень крапивой. Не успел он закончить <span class="word" data-translation="экзекуцию - execution, punishment">экзеку́цию</span>, как где-то наверху с отчаянным разливом промычал теленок. Комаров замер, затем, помогая себе руками, изо всех сил устремился вперед.
+        </div>
+
+        <div class="text">
+            Примерно на половине подъема находился широкий уступ, справа он вдавался в сосняк, образуя небольшую поляну. Там пасся теленок, привязанный к сосновому пеньку. И вот посреди полянки встретились двое ребят: сын человеческий и рыжий младенец бычок.
+        </div>
+
+        <div class="text">
+            Хотя Комарову было столько же лет, сколько теленку месяцев, они могли считаться <span class="word" data-translation="ровесниками - peers, contemporaries">рове́сниками</span>. Но теленок знал, кто такой Комаров, а Комаров не знал, кто такой теленок. Бычок смотрел на мальчика <span class="word" data-translation="кротко - meekly, gently">кро́тко</span> и равнодушно. Комаров смотрел на бычка с изумлением, готовым перейти в пылкую любовь.
+        </div>
+
+        <div class="text">
+            — Ты кто такой? — спросил Комаров.
+        </div>
+
+        <div class="text">
+            Теленок молчал, шевеля мягкими губами и перекатывая во рту жвачку. Тогда Комаров ответил сам себе:
+        </div>
+
+        <div class="text">
+            — Ты большая собака.
+        </div>
+
+        <div class="text">
+            Он протянул руку, чтобы погладить «большую собаку», но теленку не хотелось, чтобы его гладили, а быть может, его испугал стебель крапивы в руке Комарова, напоминавший ему <span class="word" data-translation="хворостину - thin stick, twig">хворости́ну</span>, какой хозяйка загоняла его во двор. Он попятился, натянул веревку, затем скакнул в сторону.
+        </div>
+
+        <div class="text">
+            — Чего ты? — <span class="word" data-translation="укоризненно - reproachfully">укори́зненно</span> сказал Комаров и шагнул к теленку.
+        </div>
+
+        <div class="text">
+            Но тому надоело отступать, он опустил <span class="word" data-translation="лобастую - broad-fronted">лоба́стую</span> голову с мокрым от вечерней росы завитком и двумя шерстистыми вздутиями на месте будущих рогов, вытянул шею и с угрожающим видом двинулся на Комарова.
+        </div>
+
+        <div class="text">
+            Лицо мальчика <span class="word" data-translation="страдальчески - painedly, sufferingly">страда́льчески</span> скривилось: он совсем не хотел ссориться. Но было что-то в характере этого человечка, что не позволяло ему отступать перед опасностью. Он тоже выставил вперед голову с двумя светлыми <span class="word" data-translation="буграми - bumps, protuberances">бугра́ми</span> на чистом высоком лбу, зажмурил глаза и прежде, нежели я успел вмешаться, кинулся на теленка лоб в лоб.
+        </div>
+
+        <div class="text">
+            Теленок не принял боя. <span class="word" data-translation="Валко - heavily, clumsily">Ва́лко</span> отступив на своих прямых шатких ножках, он повернулся и кинулся прочь. Комаров с победным криком <span class="word" data-translation="припустился - dashed, rushed">припусти́лся</span> вдогонку.
+        </div>
+
+        <div class="text">
+            Веревка позволяла теленку бежать только по кругу, он бежал куда резвее Комарова и потому на втором круге увидел вдруг прямо перед собой спину своего преследователя. Комаров был в этот миг беззащитен, но теленок, вместо того чтоб использовать свое преимущество, окончательно пал духом и отказался бороться с противником, который мог одновременно преследовать его и сзади и спереди. Он <span class="word" data-translation="понуро - dejectedly, gloomily">пону́ро</span> остановился, вздохнул глубоко и печально, как умеют вздыхать лишь взрослые быки, и, <span class="word" data-translation="пришлепнув - slapping">пришлёпнув</span> губой длинную былинку, стал ждать решения своей участи.
+        </div>
+
+        <div class="text">
+            Комарову пришлось проскакать целый круг, прежде чем он обнаружил, что враг приведен в покорность. Тогда он смело приблизился к теленку, похлопал его ладошкой по взмокшему боку, погладил его твердый, как камень, лоб, глаза под жесткими <span class="word" data-translation="вздрагивающими - twitching">вздра́гивающими</span> ресничками, мягкий резиновый нос.
+        </div>
+
+        <div class="text">
+            Теленок терпел все нежности победителя и только вздыхал.
+        </div>
+
+        <div class="text">
+            — Что, боишься? — спросил Комаров, но этим ограничилась его месть, он даже добавил в утешение и поучение теленку: — Я тебя тоже боялся, а теперь не боюсь. — Он хитро <span class="word" data-translation="прищурился - squinted">прищу́рился</span>: — А ты не большая собака. Не-ет! Ты маленькая коровка.
+        </div>
+
+        <div class="text">
+            «Му-у!» — печально отозвался теленок, заверяя Комарова, что он никогда больше не будет притворяться строптивым.
+        </div>
+
+        <div class="text">
+            — До свидания, — сказал Комаров.
+        </div>
+
+        <div class="text">
+            Он снова вышел на дорогу и вдруг замер, чуть шатнувшись назад, будто наскочил на невидимую преграду. Я сразу понял, что поразило Комарова: он ненароком оказался лицом к подножию склона, где в бесконечной глуби бесшумно и грозно пенился прибой.
+        </div>
+
+        <div class="text">
+            Зеленый коридор улицы острой стрелой летел в море. Сладкое, <span class="word" data-translation="щемящее - poignant, heart-rending">щемя́щее</span> чувство высоты, пространства и полета пронзило мальчика. Он замахал руками, запрыгал, потом стал выкрикивать какие-то непонятные, как в детской <span class="word" data-translation="считалке - counting-out rhyme">счита́лке</span>, слова, наконец запел без слов и мелодии...
+        </div>
+
+        <div class="text">
+            И вдруг песня смолкла: Комаров, словно бессильный вместить всю мощь впечатлений, повернулся и быстро заковылял прочь...
+        </div>
+
+        <div class="text">
+            Лягушка, перескочившая ему дорогу, вернула Комарова к милой земной привычности. Он побежал за лягушкой и догнал ее у самой обочины. Когда тень мальчика накрыла лягушку, она замерла, выгнув спину. Комаров схватил ее и, повернув на спинку, стал рассматривать бледное брюшко. Он рассматривал долго, тыкал пальцем в упругую пленку. Верно, он искал <span class="word" data-translation="комочек вара - a small lump of tar/pitch">комо́чек ва́ра</span> и стальной <span class="word" data-translation="рычажок - small lever">рычажо́к</span>, с помощью которого скачет игрушечная лягушка. Но у этой живот был совсем гладкий, и Комаров задумался.
+        </div>
+
+        <div class="text">
+            Панама сползла ему на нос, но он не замечал этого, поглощенный новой загадкой жизни. Он чуть сжимал и разжимал ладонь и как будто к чему-то прислушивался. Лягушка не двигалась, ее длинные сухие ножки торчали из кулака мальчика двумя хворостинками, но, верно, все же его руке сообщился трепет жизни маленького тела.
+        </div>
+
+        <div class="text">
+            — Живая! — засмеялся он и затем предложил с <span class="word" data-translation="лукаво-восторженным - slyly-delighted">лука́во-восто́рженным</span> выражением: — Давай <span class="word" data-translation="водиться - to be friends, to interact (colloquial)">води́ться</span>, а? Я тебя выпущу потом...
+        </div>
+
+        <div class="text">
+            Лягушка не возражала и осталась в кулаке Комарова.
+        </div>
+
+        <div class="text">
+            Теперь Комаров взглядом опытного следопыта обозрел окрестный мир.
+        </div>
+
+        <div class="text">
+            На высоком песчаном срезе обнажились корни сосен, тонкие корневые волоски шевелились на ветру, извивались, пуская струйки песка, и конечно же Комарову потребовалось выяснить, живые они или только притворяются, играют в одушевленную, самостоятельную жизнь. Вот он уже шагнул к песчаному срезу, но ему не суждено было провести это последнее исследование.
+        </div>
+
+        <div class="text">
+            Со всех сторон, замыкая беглеца в железный круг, двигалась <span class="word" data-translation="облава - dragnet, hunt party">обла́ва</span>. Ведомые воспитательницей, шли ее младшие помощницы, нянечки, судомойки в белых фартуках, медсестра с красным крестом на рукаве и старик сторож в валенках.
+        </div>
+
+        <div class="text">
+            — Вот он! — послышался крик, и с этим криком кончилась свобода Комарова.
+        </div>
+
+        <div class="text">
+            Комаров не понимал, чего шумят все эти люди, чего так жалобно причитают. Он ощущал себя сильным и богатым, он хотел, чтобы всем было хорошо. И когда воспитательница приблизилась к нему, он широким, <span class="word" data-translation="великодушным - magnanimous, generous">великоду́шным</span> движением протянул ей всю свою добычу: стебель крапивы, две зеленые шишки и живую лягушку.
+        </div>
+    </div>
+
+    <div class="tooltip" id="tooltip"></div>
+
+    <script>
+        const tooltip = document.getElementById('tooltip');
+        const words = document.querySelectorAll('.word');
+
+        words.forEach(word => {
+            word.addEventListener('click', function(e) {
+                const translation = this.getAttribute('data-translation');
+                
+                words.forEach(w => w.classList.remove('active'));
+                this.classList.add('active');
+                
+                tooltip.textContent = translation;
+                tooltip.classList.add('show');
+                
+                const rect = this.getBoundingClientRect();
+                const tooltipRect = tooltip.getBoundingClientRect();
+                
+                let left = rect.left + (rect.width / 2) - (tooltipRect.width / 2);
+                let top = rect.top - tooltipRect.height - 10;
+                
+                if (left < 10) left = 10;
+                if (left + tooltipRect.width > window.innerWidth - 10) {
+                    left = window.innerWidth - tooltipRect.width - 10;
+                }
+                if (top < 10) {
+                    top = rect.bottom + 10;
+                }
+                
+                tooltip.style.left = left + 'px';
+                tooltip.style.top = top + 'px';
+                
+                setTimeout(() => {
+                    tooltip.classList.remove('show');
+                    this.classList.remove('active');
+                }, 3000);
+            });
+        });
+
+        document.addEventListener('click', function(e) {
+            if (!e.target.classList.contains('word')) {
+                tooltip.classList.remove('show');
+                words.forEach(w => w.classList.remove('active'));
+            }
+        });
+    </script>
+</body>
+</html>
+```
+
+Исправлено: `ко́мочек ва́ра` → **комо́чек ва́ра** (ударение перенесено на «о» в слове «комочек»). Остальное без изменений.
